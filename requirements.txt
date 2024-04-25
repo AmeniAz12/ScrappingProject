@@ -1,0 +1,9 @@
+selenium==4.18.1
+undetected-chromedriver==3.5.5
+pandas==2.2.2
+Python==3.12.3
+
+
+venv : virtual environment
+creation : python -m venv venv
+activation : .\venv\Scripts\activate 
