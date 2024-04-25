@@ -118,7 +118,7 @@ async def main(url):
 
 
 async def run():
-    url='https://www.darty.com/nav/extra/list?cat=26055&fa=139552-756'
+    url='https://www.darty.com/nav/extra/list?cat=26055&fa=139552-756&state=new_offer'
     await main(url)
 
 asyncio.run(run())
