@@ -1,15 +1,3 @@
 selenium==4.18.1
 undetected-chromedriver==3.5.5
 pandas==2.2.2
-
-Python==3.12.3
-
-venv : virtual environment
-Etapes :
-    creation : python -m venv venv
-    activation : .\venv\Scripts\activate 
-    installation : 
-    - pip install selenium==4.18.1
-    - pip install undetected-chromedriver==3.5.5    
-    - pip install pandas==2.2.2
-    runproject : python .\file.py
